@@ -1,1 +1,67 @@
-/
+# Postgres Database Schema
+## `users`
+| **column name** |**data type**|        **details**        |
+|:---------------:|:-----------:|:-------------------------:|
+|`id`             | integer     | not null, primary key     |
+|`first-name`     | string      | not null, indexed         |
+|`last-name`      | string      | not null, indexed         |
+|`email`          | string      | not null, indexed, unique |
+|`password-digest`| string      | not null                  |
+|`session-token`  | string      | not null, indexed, unique |
+|`created_at`     | datetime    | not null                  |
+|`updated_at`     | datetime    | not null                  |
+
++ index on `first-name`
++ index on `last-name`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
++ has_one cart
++ has_many reviews
+
+## `carts`
+| **column name** |**data type**|           **details**           |
+|:---------------:|:-----------:|:-------------------------------:|
+|`id`             | integer     | not null, primary key           |
+|`shopper_id`     | integer     | not null, indexed, foreign key  |
+|`created_at`     | datetime    | not null                        |
+|`updated_at`     | datetime    | not null                        |
+
++ index on `shopper_id`
++ `shopper_id` references `users`
++ belongs_to shopper
++ has_many items
+
+## `items`
+| **column name** |**data type**|           **details**           |
+|:---------------:|:-----------:|:-------------------------------:|
+|`id`             | integer     | not null, primary key           |
+|`name`           | integer     | not null                        |
+|`type`           | string      |                                 |
+|`price`          | integer      | not null                        |
+|`cart_id`        | integer     | not null, indexed, foreign key  |
+|`created_at`     | datetime    | not null                        |
+|`updated_at`     | datetime    | not null                        |
+ 
++ index on `cart_id`
++ `cart_id` references `carts`
++ belongs_to cart
++ has_many reviews
+
+## `reviews`
+| **column name** |**data type**|           **details**           |
+|:---------------:|:-----------:|:-------------------------------:|
+|`id`             | integer     | not null, primary key           |
+|`title`          | string      | not null                        |
+|`body`           | text        | not null                        |
+|`rating`         | integer     | not null                        |
+|`item_id`        | integer     | not null, indexed, foreign key  |
+|`reviewer_id`    | integer     | not null, indexed, foreign key  |
+|`created_at`     | datetime    | not null                        |
+|`updated_at`     | datetime    | not null                        |
+ 
++ index on `item_id`
++ index on `reviewer_id`
++ `item_id` references `items`
++ `reviewer_id` references `users`
++ belongs_to item
++ belongs_to reviewer
