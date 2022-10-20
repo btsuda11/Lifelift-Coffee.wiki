@@ -1,4 +1,4 @@
-Welcome to the hot_bean_juice wiki!
+Welcome to the hot bean juice wiki!
 
 # hot bean juice Design Documents
 
