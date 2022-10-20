@@ -6,7 +6,6 @@ Welcome to the hot_bean_juice wiki!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Frontend Routes and Components](frontend-routes)
++ [Backend Routes](backend-routes)
