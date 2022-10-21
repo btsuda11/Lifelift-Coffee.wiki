@@ -22,13 +22,16 @@
 | **column name** |**data type**|           **details**           |
 |:---------------:|:-----------:|:-------------------------------:|
 |`id`             | integer     | not null, primary key           |
+|`quantity`       | integer     | not null, primary key           |
 |`shopper_id`     | integer     | not null, indexed, foreign key  |
 |`product_id`     | integer     | not null, indexed, foreign key  |
 |`created_at`     | datetime    | not null                        |
 |`updated_at`     | datetime    | not null                        |
 
 + index on `shopper_id`
++ index on `product_id`
 + `shopper_id` references `users`
++ `product_id` references `products`
 + `belongs_to shopper`
 + `belongs_to product`
 
@@ -40,13 +43,10 @@
 |`type`           | string      |                                 |
 |`description`    | text        | not null                        |
 |`price`          | float       | not null                        |
-|`cart_id`        | integer     | not null, indexed, foreign key  |
 |`created_at`     | datetime    | not null                        |
 |`updated_at`     | datetime    | not null                        |
  
-+ index on `cart_id`
-+ `cart_id` references `carts`
-+ `belongs_to cart`
++ `has_many cart_items`
 + `has_many reviews`
 
 ## `reviews`
