@@ -15,21 +15,22 @@
 + index on `last-name`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_one cart`
++ `has_many cart_items`
 + `has_many reviews`
 
-## `carts`
+## `cart_items`
 | **column name** |**data type**|           **details**           |
 |:---------------:|:-----------:|:-------------------------------:|
 |`id`             | integer     | not null, primary key           |
 |`shopper_id`     | integer     | not null, indexed, foreign key  |
+|`product_id`     | integer     | not null, indexed, foreign key  |
 |`created_at`     | datetime    | not null                        |
 |`updated_at`     | datetime    | not null                        |
 
 + index on `shopper_id`
 + `shopper_id` references `users`
 + `belongs_to shopper`
-+ `has_many products`
++ `belongs_to product`
 
 ## `products`
 | **column name** |**data type**|           **details**           |
