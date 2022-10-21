@@ -14,8 +14,8 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `carts`
-
+### `cart_items`
++ `POST /api/cart_items` - 
 
 ### `products`
 + `GET /api/products` - 
