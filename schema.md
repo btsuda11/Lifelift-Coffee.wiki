@@ -15,8 +15,8 @@
 + index on `last-name`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ has_one cart
-+ has_many reviews
++ `has_one cart`
++ `has_many reviews`
 
 ## `carts`
 | **column name** |**data type**|           **details**           |
@@ -28,8 +28,8 @@
 
 + index on `shopper_id`
 + `shopper_id` references `users`
-+ belongs_to shopper
-+ has_many items
++ `belongs_to shopper`
++ `has_many items`
 
 ## `items`
 | **column name** |**data type**|           **details**           |
@@ -44,8 +44,8 @@
  
 + index on `cart_id`
 + `cart_id` references `carts`
-+ belongs_to cart
-+ has_many reviews
++ `belongs_to cart`
++ `has_many reviews`
 
 ## `reviews`
 | **column name** |**data type**|           **details**           |
@@ -63,5 +63,5 @@
 + index on `reviewer_id`
 + `item_id` references `items`
 + `reviewer_id` references `users`
-+ belongs_to item
-+ belongs_to reviewer
++ `belongs_to item`
++ `belongs_to reviewer`
