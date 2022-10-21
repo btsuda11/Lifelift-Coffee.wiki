@@ -3,16 +3,14 @@
 | **column name** |**data type**|        **details**        |
 |:---------------:|:-----------:|:-------------------------:|
 |`id`             | integer     | not null, primary key     |
-|`first-name`     | string      | not null, indexed         |
-|`last-name`      | string      | not null, indexed         |
+|`name`           | string      | not null, indexed         |
 |`email`          | string      | not null, indexed, unique |
 |`password-digest`| string      | not null                  |
 |`session-token`  | string      | not null, indexed, unique |
 |`created_at`     | datetime    | not null                  |
 |`updated_at`     | datetime    | not null                  |
 
-+ index on `first-name`
-+ index on `last-name`
++ index on `name`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many cart_items`
