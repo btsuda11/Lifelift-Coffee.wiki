@@ -37,6 +37,7 @@
 |`id`             | integer     | not null, primary key           |
 |`name`           | integer     | not null                        |
 |`type`           | string      |                                 |
+|`description`    | text        |                                 |
 |`price`          | float       | not null                        |
 |`cart_id`        | integer     | not null, indexed, foreign key  |
 |`created_at`     | datetime    | not null                        |
