@@ -15,9 +15,12 @@
 + `DELETE /api/session` - log out
 
 ### `cart_items`
-+ `POST /api/cart_items` - 
++ `GET /api/cart_items` - view a cart
++ `POST /api/cart_items` - add an item to cart
++ `PATCH /api/cart_items/:id` - update an item in cart
++ `DELETE /api/cart_items/:id` - delete an item from cart
 
 ### `products`
-+ `GET /api/products` - 
-+ `GET /api/products/:id` - 
-+ `POST /api/carts/:cart_id/` - 
++ `GET /api/products` - returns all products
++ `GET /api/products/:id` - returns a specific product
+
