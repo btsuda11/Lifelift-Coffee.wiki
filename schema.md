@@ -22,7 +22,7 @@
 | **column name** |**data type**|           **details**           |
 |:---------------:|:-----------:|:-------------------------------:|
 |`id`             | integer     | not null, primary key           |
-|`quantity`       | integer     | not null, primary key           |
+|`quantity`       | integer     | not null                        |
 |`shopper_id`     | integer     | not null, indexed, foreign key  |
 |`product_id`     | integer     | not null, indexed, foreign key  |
 |`created_at`     | datetime    | not null                        |
