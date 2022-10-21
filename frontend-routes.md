@@ -13,7 +13,3 @@
     + `ProductIndexItem`
 + `/products/:productName`
   + `ProductShow`
-+ `/search`
-  + ``
-+ `/search?:queryString`
-  + ``
