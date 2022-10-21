@@ -29,9 +29,9 @@
 + index on `shopper_id`
 + `shopper_id` references `users`
 + `belongs_to shopper`
-+ `has_many items`
++ `has_many products`
 
-## `items`
+## `products`
 | **column name** |**data type**|           **details**           |
 |:---------------:|:-----------:|:-------------------------------:|
 |`id`             | integer     | not null, primary key           |
@@ -55,14 +55,14 @@
 |`title`          | string      | not null                        |
 |`body`           | text        | not null                        |
 |`rating`         | integer     | not null                        |
-|`item_id`        | integer     | not null, indexed, foreign key  |
+|`product_id`     | integer     | not null, indexed, foreign key  |
 |`reviewer_id`    | integer     | not null, indexed, foreign key  |
 |`created_at`     | datetime    | not null                        |
 |`updated_at`     | datetime    | not null                        |
  
-+ index on `item_id`
++ index on `product_id`
 + index on `reviewer_id`
-+ `item_id` references `items`
++ `product_id` references `products`
 + `reviewer_id` references `users`
-+ `belongs_to item`
++ `belongs_to product`
 + `belongs_to reviewer`
