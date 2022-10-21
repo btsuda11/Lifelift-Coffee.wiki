@@ -4,7 +4,7 @@ Welcome to the hot bean juice wiki!
 
 [hot bean juice Live]() (this link doesn't work yet)
 
-+ [MVP List](mvp-list)
++ [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes)
