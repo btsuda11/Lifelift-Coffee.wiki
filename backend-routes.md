@@ -18,3 +18,6 @@
 
 
 ### `products`
++ `GET /api/products` - 
++ `GET /api/products/:id` - 
++ `POST /api/carts/:cart_id/` - 
