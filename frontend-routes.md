@@ -1,6 +1,7 @@
 ## Frontend Routes
 + `/`
   + `Splash`
+  + `CartComponent`
 + `/account/:accountId`
   + `ProfileComponent`
 + `/account/login`
