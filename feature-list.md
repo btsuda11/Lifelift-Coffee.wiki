@@ -15,7 +15,6 @@ hot bean juice, a clone of Lifeboost Coffee, is a healthy coffee brand website, 
 
 ### 4. Cart (11/03-11/04, 2 days)
   + Users can add, remove, and update items in their cart
-  + Users can do a one-time purchase or subscribe to a regular delivery of a coffee product
 
 ### 5. Interactive home page (11/05, 1 day)
   + Users can view information about hot bean juice on the home page
