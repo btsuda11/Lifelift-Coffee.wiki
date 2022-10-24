@@ -1,7 +1,7 @@
 ## Frontend Routes
 + `/`
   + `Splash`
-  + `CartComponent`
+  + `CartComponent` (has cart sidebar)
 + `/account/:accountId`
   + `ProfileComponent`
 + `/account/login`
@@ -13,3 +13,5 @@
     + `ProductIndexItem`
 + `/products/:productName`
   + `ProductShow`
+  + `ReviewIndex`
+  + `ReviewForm`
