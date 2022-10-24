@@ -2,8 +2,8 @@
 + `/`
   + `Splash`
   + `CartComponent` (cart sidebar)
-+ `/account/:accountId`
-  + `ProfileComponent`
++ `/account`
+  + `Account`
 + `/account/login`
   + `SessionForm`
 + `/account/register`
