@@ -25,6 +25,7 @@
 + `GET /api/products/:id` - returns a specific product
 
 ### `reviews`
++ `GET /api/reviews` - returns all reviews
 + `POST /api/reviews` - add a review to a specific product
 + `PATCH /api/products/:id` - update a review
 + `DELETE /api/products/:id` - delete a review
