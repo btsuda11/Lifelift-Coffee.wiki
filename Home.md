@@ -1,8 +1,8 @@
-Welcome to the hot bean juice wiki!
+Welcome to the Lifelift Coffee wiki!
 
-# hot bean juice Design Documents
+# Lifelift Coffee Design Documents
 
-[hot bean juice Live]() (this link doesn't work yet)
+[Lifelift Coffee Live]() (this link doesn't work yet)
 
 + [Feature List](feature-list)
 + [Schema](schema)
