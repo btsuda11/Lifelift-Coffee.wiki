@@ -15,3 +15,5 @@
   + `ProductShow`
   + `ReviewIndex`
   + `ReviewForm`
++ `/search`
+  + `SearchPage`
