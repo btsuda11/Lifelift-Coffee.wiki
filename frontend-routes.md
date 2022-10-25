@@ -12,25 +12,10 @@
 + `/account/register`
   + `SignUpForm`
 
-+ `/products`
-  + `AllProductsIndex`
++ `/products/:category`
+  + `ProductsIndex`
 
-+ `/products/light-medium-dark-roasts`
-  + `LightMediumDarkRoastsIndex`
-
-+ `/products/decaf-coffee`
-  + `DecafCoffeeIndex`
-
-+ `/products/flavored-coffee`
-  + `FlavoredCoffeeIndex`
-
-+ `/products/coffee-pods`
-  + `CoffeePodsIndex`
-
-+ `/products/health-boosters`
-  + `HealthBoostersIndex`
-
-+ `/products/:productId`
++ `/product/:productId`
   + `ProductShow`
   + `ReviewIndex`
   + `ReviewForm`
