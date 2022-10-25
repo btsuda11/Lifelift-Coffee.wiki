@@ -16,4 +16,4 @@
   + `ReviewIndex`
   + `ReviewForm`
 + `/search`
-  + `SearchPage`
+  + `SearchComponent`
