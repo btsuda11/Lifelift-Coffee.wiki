@@ -8,10 +8,10 @@
   + `SessionForm`
 + `/account/register`
   + `SessionForm`
-+ `/collections/all-products-new`
++ `/products`
   + `ProductsIndex`
     + `ProductIndexItem`
-+ `/products/:productName`
++ `/products/:productId`
   + `ProductShow`
   + `ReviewIndex`
   + `ReviewForm`
