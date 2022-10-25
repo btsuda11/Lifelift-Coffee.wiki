@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information for the account
++ `GET /api/users/:id` - returns the user information for the account
 + `POST /api/users` - sign up
 
 ### `session`
