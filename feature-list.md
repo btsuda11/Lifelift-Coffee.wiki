@@ -1,6 +1,6 @@
 #  Feature List
 
-hot bean juice, a clone of Lifeboost Coffee, is a healthy coffee brand website, where users can purchase or subscribe to different roasts of coffee.
+Lifelift Coffee, a clone of Lifeboost Coffee, is a healthy coffee brand website, where users can purchase or subscribe to different roasts of coffee.
 
 ### 1. New account creation, login, demo login, and profile (10/28 - 10/30, 3 days)
   + Users can sign up, sign in, and log out
