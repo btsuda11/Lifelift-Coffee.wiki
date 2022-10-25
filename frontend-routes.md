@@ -5,9 +5,9 @@
 + `/account`
   + `Account`
 + `/account/login`
-  + `SessionForm`
+  + `LoginForm`
 + `/account/register`
-  + `SessionForm`
+  + `SignUpForm`
 + `/products`
   + `ProductsIndex`
     + `ProductIndexItem`
