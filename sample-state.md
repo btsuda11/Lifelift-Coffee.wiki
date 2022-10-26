@@ -20,6 +20,7 @@
       1: {
         id: 1, 
         name: "Medium Roast",
+        category: "light-medium-dark-roasts",
         type: "ground",
         description: "Careful selection of mature coffee cherries, meticulous processing from fermentation, to spring water washing, to drying 
           and rigorous testing for toxins, to a perfected roasting process makes our low acid coffee beans the healthiest, best tasting, most 
