@@ -39,6 +39,7 @@
 |`id`             | integer     | not null, primary key           |
 |`name`           | integer     | not null                        |
 |`category`       | string      | not null                        |
+|`type`           | string      | not null                        |
 |`description`    | text        | not null                        |
 |`price`          | float       | not null                        |
 |`created_at`     | datetime    | not null                        |
