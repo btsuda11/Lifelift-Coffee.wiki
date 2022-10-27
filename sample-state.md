@@ -4,7 +4,8 @@
     users: {
       1: {
         id: 1,
-        name: "Coffee Lover",
+        firstName: "Coffee",
+        lastName: "Lover",
         email: "coffeelover@gmail.com"
       }
     },
