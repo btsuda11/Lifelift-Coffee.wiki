@@ -37,7 +37,7 @@
 | **column name** |**data type**|           **details**           |
 |:---------------:|:-----------:|:-------------------------------:|
 |`id`             | integer     | not null, primary key           |
-|`name`           | integer     | not null                        |
+|`name`           | string      | not null                        |
 |`category`       | string      | not null                        |
 |`type`           | string      | not null                        |
 |`description`    | text        | not null                        |
