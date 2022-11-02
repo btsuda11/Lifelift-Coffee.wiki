@@ -18,15 +18,8 @@
       }
     },
     products: {
-      1: {
-        id: 1, 
+      mediumRoast: {
         name: "Medium Roast",
-        category: "light-medium-dark-roasts",
-        type: "ground",
-        description: "Careful selection of mature coffee cherries, meticulous processing from fermentation, to spring water washing, to drying 
-          and rigorous testing for toxins, to a perfected roasting process makes our low acid coffee beans the healthiest, best tasting, most 
-          smooth coffee you’ll ever try. ",
-        price: 27.95,
         imageUrl: "/images/products/1.svg"
       }
     },
