@@ -12,20 +12,33 @@
     cartItems: {
       1: {
         id: 1,
+        name: "Medium Roast",
+        productType: "Ground",
+        price: 27.95,
         quantity: 3,
         shopperId: 1,
-        productId: 1
+        productId: 1,
+        photoUrls: "..."
       }
     },
     products: {
-      mediumRoast: {
-        name: "Medium Roast",
-        imageUrl: "/images/products/1.svg"
-      }
+      mediumRoast: [
+        {
+          id: 1,
+          name: "Medium Roast",
+          amount: 1,
+          category: "Light Medium Dark Roasts",
+          productType: "Ground",
+          description: "...",
+          price: 27.95,
+          photoUrls: "..."
+        }
+      ]
     },
     reviews: {
       1: {
         id: 1,
+        reviewerName: "Coffee Lover",
         title: "Awesome coffee", 
         body: "Smooth great quality coffee! Love",
         rating: 5,
