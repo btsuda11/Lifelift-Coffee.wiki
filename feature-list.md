@@ -16,7 +16,7 @@ Lifelift Coffee, a clone of Lifeboost Coffee, is a healthy coffee brand website,
   + Users can add, remove, and update items in their cart
 
 ### 5. Interactive home page (11/05, 1 day)
-  + Users can view information about hot bean juice on the home page
+  + Users can view information about Lifelift Coffee on the home page
 
 ### 6. Reviews (11/06-11/07, 2 days)
   + Users can leave, delete, and update reviews on items
