@@ -39,7 +39,8 @@
 |`id`             | integer     | not null, primary key           |
 |`name`           | string      | not null                        |
 |`category`       | string      | not null                        |
-|`type`           | string      | not null                        |
+|`product_type`   | string      | not null                        |
+|`amount`         | string      | not null                        |
 |`description`    | text        | not null                        |
 |`price`          | float       | not null                        |
 |`image_url`      | string      |                                 |
