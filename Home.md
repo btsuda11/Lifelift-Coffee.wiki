@@ -2,7 +2,7 @@ Welcome to the Lifelift Coffee wiki!
 
 # Lifelift Coffee Design Documents
 
-[Lifelift Coffee Live]() (this link doesn't work yet)
+[Lifelift Coffee Live](https://lifeliftcoffee.onrender.com/)
 
 + [Feature List](feature-list)
 + [Schema](schema)
