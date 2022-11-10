@@ -26,6 +26,3 @@ Lifelift Coffee, a clone of Lifeboost Coffee, is a healthy coffee brand website,
   + Users can search for coffee products through a search bar
 
 ### 8. Production README (11/10, 0.5 days)
-
-### 9. Bonus
-  + Users can edit their information on their private dashboard when logged in
