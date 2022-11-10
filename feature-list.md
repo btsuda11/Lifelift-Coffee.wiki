@@ -6,7 +6,7 @@ Lifelift Coffee, a clone of Lifeboost Coffee, is a healthy coffee brand website,
   + Users can sign up, sign in, and log out
   + Users can use a demo login to try the site
 
-### 2. Hosting on Heroku (10/31, 1 day)
+### 2. Hosting on render (10/31, 1 day)
 
 ### 3. Product listings (11/01-11/02, 2 days)
   + Users can view all of the coffee products offered
