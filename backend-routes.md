@@ -7,7 +7,6 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users/:id` - returns the user information for the account
 + `POST /api/users` - sign up
 
 ### `session`
@@ -22,9 +21,11 @@
 
 ### `products`
 + `GET /api/products` - returns all products
-+ `GET /api/products/:id` - returns a specific product
++ `GET /api/products/:product_name` - returns all options for a specific product
++ `GET /api/products/search/:query` - returns all products for a given search
 
 ### `reviews`
++ `GET /api/products/:product_name/reviews` - returns all reviews for a specific product
 + `POST /api/reviews` - add a review to a specific product
 + `PATCH /api/reviews/:id` - update a review
 + `DELETE /api/reviews/:id` - delete a review
