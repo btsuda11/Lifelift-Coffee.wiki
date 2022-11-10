@@ -1,24 +1,37 @@
 ## Frontend Routes
+
++ `Header`
++ `CartSideBar`
++ `Footer`
+
 + `/`
-  + `Splash`
-  + `CartComponent` (cart sidebar)
+  + `SplashPage`
+
++ `/our-story`
+  + `OurStoryPage`
 
 + `/account`
-  + `Account`
+  + `Profile`
 
 + `/account/login`
-  + `LoginForm`
+  + `LoginPage`
 
 + `/account/register`
-  + `SignUpForm`
+  + `SignUpPage`
+
++ `/products`
+  + `ProductIndex`
 
 + `/products/:category`
-  + `ProductsIndex`
+  + `ProductIndex`
 
-+ `/product/:productId`
++ `/product/:productName`
   + `ProductShow`
   + `ReviewIndex`
   + `ReviewForm`
 
 + `/search`
-  + `SearchComponent`
+  + `SearchPage`
+
++ `/search-results`
+  + `SearchIndex`
